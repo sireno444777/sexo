@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Música - El Eco Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <button class="menu-toggle" id="mobile-menu" aria-label="Abrir menú">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <h1>EL ECO DIGITAL</h1>
+        <p class="seccion-texto">Cultura > Música</p>
+    
+    
+     <nav id="nav-menu">
+        <a href="index.html">Inicio</a>
+        <a href="tecnologia.html">Tecnología</a>
+        <a href="deportes.html">Deportes</a>
+        <a href="cultura.html">Cultura</a>
+        <a href="comida.html">Comida</a>
+        <a href="moda.html">Moda</a>
+        <a href="musica.html">Música</a>
+     </nav>
+    </header>
+    <div class="main-container">
+        <main class="noticia-principal">
+            <span class="tag">Audio</span>
+            <p class="fecha-publicacion">Publicado: 29 MAY 2026</p>
+
+            <h1>El auge del Synth-Algorítmico: Festivales híbridos rompen récords</h1>
+            
+            <img src="https://cloudfront-us-east-1.images.arcpublishing.com/infobae/H2AK4GCTGJG5XM624GCXIUIFYY.png" alt="Festival de Música" class="img-noticia">
+            
+            <p class="subtitulo">Los ritmos ya no son fijos: ahora mutan en tiempo real según la energía colectiva de la audiencia.</p>
+
+            <div class="contenido-texto">
+                <p>Los productores musicales están utilizando motores de síntesis neuronal en vivo para mutar los ritmos según los latidos y la energía de la pista de baile. Este nuevo género fusiona el sonido crudo del techno de los 90 con improvisaciones infinitas generadas por códigos matemáticos.</p>
+                
+                <p>Expertos de la industria predicen que para el próximo año, los conciertos "estáticos" serán cosa del pasado, dando paso a experiencias sonoras únicas que nunca se repiten de la misma forma.</p>
+            </div>
+        </main>
+
+        <aside class="relacionados">
+            <h3>Artículos relacionados</h3>
+            
+            <a href="#" class="mini-noticia-link">
+                <div class="mini-noticia">
+                    <img src="https://preview.redd.it/i-just-love-this-modular-diy-enclosure-system-finally-i-v0-gmj88rlf6oqc1.jpeg?auto=webp&s=d5e9a1a4efefb6ef490e18119e2c289caeeba42c" alt="Estudio Modular">
+                    <div class="mini-info">
+                       <span class="tag-mini">Producción</span>
+                       <p class="titulo-relacionado">Hardware modular que puedes imprimir en 3D.</p>
+                    </div>
+                </div>
+            </a>
+            
+            <a href="#" class="mini-noticia-link">
+                <div class="mini-noticia">
+                     <img src="https://esquirecolombia.com/wp-content/uploads/2026/03/artistas-conciertos-holograma-soda-stereo-860x484.jpg" alt="Hologramas">
+                     <div class="mini-info">
+                         <span class="tag-mini">Conciertos</span>
+                         <p class="titulo-relacionado">Bandas holográficas dan giras globales simultáneas.</p>
+                     </div>
+                </div>
+            </a>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 El Eco Digital | Frecuencia Futura</p>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('mobile-menu');
+        const navMenu = document.getElementById('nav-menu');
+
+        menuBtn.addEventListener('click', (e) => {
+            navMenu.classList.toggle('active');
+            e.stopPropagation();
+        });
+
+        document.addEventListener('click', (e) => {
+            if (navMenu.classList.contains('active') && !navMenu.contains(e.target)) {
+                navMenu.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>

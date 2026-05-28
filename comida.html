@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comida - El Eco Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <button class="menu-toggle" id="mobile-menu" aria-label="Abrir menú">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <h1>EL ECO DIGITAL</h1>
+        <p class="seccion-texto">Tendencias > Gastronomía</p>
+    
+     <nav id="nav-menu">
+        <a href="index.html">Inicio</a>
+        <a href="tecnologia.html">Tecnología</a>
+        <a href="deportes.html">Deportes</a>
+        <a href="cultura.html">Cultura</a>
+        <a href="comida.html">Comida</a>
+        <a href="moda.html">Moda</a>
+        <a href="musica.html">Música</a>
+     </nav>
+    </header>
+    
+    <div class="main-container">
+        <main class="noticia-principal">
+            <span class="tag">FoodTech</span>
+            <p class="fecha-publicacion">Publicado: 29 MAY 2026</p>
+
+            <h1>Impresión molecular de alimentos llega a las cocinas domésticas</h1>
+            
+            <img src="https://www.el-mexicano.com.mx/Uploads/Article/0/f405efaf-a572-4f9c-b9d5-08898a306586.png" alt="Comida molecular futurista" class="img-noticia">
+            
+            <p class="subtitulo">Los superalimentos impresos con perfiles nutricionales milimétricos están transformando la dieta diaria.</p>
+
+            <div class="contenido-texto">
+                <p>La carne cultivada de laboratorio ya comparte espacio en los menús premium. Restaurantes galardonados experimentan con sabores completamente sintéticos que imitan texturas orgánicas imposibles de encontrar en la naturaleza.</p>
+                
+                <p>Lo que antes era ciencia ficción, hoy es un electrodoméstico más que permite a los usuarios "descargar" cenas diseñadas por chefs estrella directamente a sus platos.</p>
+            </div>
+        </main>
+
+        <aside class="relacionados">
+            <h3>Artículos relacionados</h3>
+            
+            <a href="#" class="mini-noticia-link">
+                <div class="mini-noticia">
+                    <img src="https://i.blogs.es/f7c1b1/atomo-coffee/500_333.jpeg" alt="Café sintético">
+                    <div class="mini-info">
+                       <span class="tag-mini">Sustentable</span>
+                       <p class="titulo-relacionado">Café sin grano: el nuevo estándar de la cafeína limpia.</p>
+                    </div>
+                </div>
+             </a>
+             
+            <a href="#" class="mini-noticia-link">
+                <div class="mini-noticia">
+                     <img src="https://noticias.udec.cl/app/uploads/2024/10/capsula-microalgas.jpg" alt="Microalgas">
+                     <div class="mini-info">
+                         <span class="tag-mini">Salud</span>
+                         <p class="titulo-relacionado">Cápsulas de microalgas que reemplazan los desayunos.</p>
+                     </div>
+                </div>
+            </a>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 El Eco Digital | Gastronomía del Futuro</p>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('mobile-menu');
+        const navMenu = document.getElementById('nav-menu');
+
+        menuBtn.addEventListener('click', (e) => {
+            navMenu.classList.toggle('active');
+            e.stopPropagation();
+        });
+
+        document.addEventListener('click', (e) => {
+            if (navMenu.classList.contains('active') && !navMenu.contains(e.target)) {
+                navMenu.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>

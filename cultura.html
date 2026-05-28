@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cultura - El Eco Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <button class="menu-toggle" id="mobile-menu" aria-label="Abrir menú">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <h1>EL ECO DIGITAL</h1>
+        <p class="seccion-texto">Arte, Música y Tradiciones</p>
+    
+
+     <nav id="nav-menu">
+        <a href="index.html">Inicio</a>
+        <a href="tecnologia.html">Tecnología</a>
+        <a href="deportes.html">Deportes</a>
+        <a href="cultura.html">Cultura</a>
+        <a href="comida.html">Comida</a>
+        <a href="moda.html">Moda</a>
+        <a href="musica.html">Música</a>
+     </nav>
+    </header>
+    <div class="main-container">
+        <main class="noticia-principal">
+            <article class="noticia-cuerpo">
+                <span class="tag">Arte</span>
+                <p class="fecha-publicacion">Publicado: 29 MAY 2026</p>
+                
+                <h1>El Renacimiento del Arte Digital</h1>
+                
+                <img src="https://i0.wp.com/culturaconectada.com/wp-content/uploads/2024/11/quantum-memories.jpg?fit=1200%2C800&ssl=1&w=640" alt="Exposición de Arte Digital" class="img-noticia">
+                
+                <p class="subtitulo">Galerías de todo el mundo están abriendo sus puertas a exposiciones de arte generativo y realidad virtual.</p>
+                
+                <div class="contenido-texto">
+                    <p>Esta nueva tendencia permite al público "entrar" literalmente en los cuadros de los artistas más famosos, transformando la observación pasiva en una experiencia inmersiva total.</p>
+                </div>
+            </article>
+
+            <article class="noticia-secundaria">
+                <span class="tag">Cine</span>
+                <h2>Festivales de Cine este Mes</h2>
+                <p>Este fin de semana arranca el festival internacional con más de 50 películas independientes que buscan ganar el premio a la mejor dirección y guion original.</p>
+            </article>
+            
+            <section class="agenda-vandal">
+                <h3>Agenda Cultural</h3>
+                <ul>
+                    <li>Conciertos de temporada: Jazz en el parque</li>
+                    <li>Museos gratis los domingos (Todo el mes)</li>
+                    <li>Taller de arte urbano en el centro</li>
+                </ul>
+            </section>
+        </main>
+
+        <aside class="relacionados">
+            <h3>Artículos relacionados</h3>
+    
+            <a href="lentes.html" class="mini-noticia-link">
+                <div class="mini-noticia">
+                    <img src="https://revistamercado.do/wp-content/uploads/2024/09/gafas-de-realidad-aumentada-meta-orion.jpg" alt="Lentes RA">
+                    <div class="mini-info">
+                       <span class="tag-mini">Gadgets</span>
+                       <p class="titulo-relacionado">Nuevos lentes de realidad aumentada llegan al mercado.</p>
+                    </div>
+                </div>
+             </a>
+
+            <a href="clima.html" class="mini-noticia-link">
+                <div class="mini-noticia">
+                     <img src="https://wmo.int/sites/default/files/article_bulletin/featured_media/NWP_3.png" alt="Clima IA">
+                     <div class="mini-info">
+                         <span class="tag-mini">IA</span>
+                         <p class="titulo-relacionado">Algoritmos que predicen el clima con precisión.</p>
+                     </div>
+                </div>
+            </a>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 El Eco Digital | Sección Cultura</p>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('mobile-menu');
+        const navMenu = document.getElementById('nav-menu');
+
+        menuBtn.addEventListener('click', (e) => {
+            navMenu.classList.toggle('active');
+            e.stopPropagation();
+        });
+
+        document.addEventListener('click', (e) => {
+            if (navMenu.classList.contains('active') && !navMenu.contains(e.target)) {
+                navMenu.classList.remove('active');
+            }
+        });
+    </script>
+
+</body>
+</html>

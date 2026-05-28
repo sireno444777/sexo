@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecnología - El Eco Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <button class="menu-toggle" id="mobile-menu" aria-label="Abrir menú">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <h1>EL ECO DIGITAL</h1>
+        <p class="seccion-texto">Innovación y Futuro</p>
+    
+
+     <nav id="nav-menu">
+        <a href="index.html">Inicio</a>
+        <a href="tecnologia.html">Tecnología</a>
+        <a href="deportes.html">Deportes</a>
+        <a href="cultura.html">Cultura</a>
+        <a href="comida.html">Comida</a>
+        <a href="moda.html">Moda</a>
+        <a href="musica.html">Música</a>
+     </nav>
+    </header>
+    
+    <div class="main-container">
+        <main class="noticia-principal">
+            <article class="noticia-cuerpo">
+                <span class="tag">Inteligencia Artificial</span>
+                <p class="fecha-publicacion">Publicado: 29 MAY 2026</p>
+                
+                <h1>La Inteligencia Artificial revoluciona la Web</h1>
+                
+                <img src="https://www.camarabilbao.com/wp-content/uploads/2024/04/inteligencia-artificial-formacion-empresa.jpeg" alt="IA" class="img-noticia">
+                
+                <p class="subtitulo">Las nuevas herramientas de IA están permitiendo crear sitios web más rápidos, accesibles y ultra-personalizados.</p>
+                
+                <div class="contenido-texto">
+                    <p>La integración total de asistentes inteligentes ya es una realidad en los navegadores modernos. Estas herramientas no solo ayudan a los desarrolladores a escribir código más limpio, sino que adaptan la interfaz en tiempo real según las necesidades del usuario.</p>
+                </div>
+            </article>
+
+            <article class="noticia-secundaria">
+                <span class="tag">Gadgets</span>
+                <h2>El fin de las contraseñas</h2>
+                <div class="contenido-texto">
+                    <p>Nuevos dispositivos biométricos prometen eliminar los logins tradicionales. El reconocimiento de iris y los patrones de voz se posicionan como el estándar definitivo de seguridad total.</p>
+                </div>
+            </article>
+            
+            <section class="agenda-vandal">
+                <h3>Lo más leído</h3>
+                <ul class="lista-populares">
+                    <li>Próximos Smartphones: Lanzamientos 2026</li>
+                    <li>Guía de Ciberseguridad para el Hogar</li>
+                    <li>El impacto de la computación cuántica</li>
+                </ul>
+            </section>
+        </main>
+
+        <aside class="relacionados">
+            <h3>Artículos relacionados</h3>
+    
+            <a href="lentes.html" class="mini-noticia-link">
+                <div class="mini-noticia">
+                    <img src="https://revistamercado.do/wp-content/uploads/2024/09/gafas-de-realidad-aumentada-meta-orion.jpg" alt="Lentes RA">
+                    <div class="mini-info">
+                       <span class="tag-mini">Gadgets</span>
+                       <p class="titulo-relacionado">Nuevos lentes de realidad aumentada llegan al mercado.</p>
+                    </div>
+                </div>
+             </a>
+
+            <a href="clima.html" class="mini-noticia-link">
+                <div class="mini-noticia">
+                     <img src="https://wmo.int/sites/default/files/article_bulletin/featured_media/NWP_3.png" alt="Clima IA">
+                     <div class="mini-info">
+                         <span class="tag-mini">IA</span>
+                         <p class="titulo-relacionado">Algoritmos que predicen el clima con precisión total.</p>
+                     </div>
+                </div>
+            </a>
+
+            <a href="css-moderno.html" class="mini-noticia-link">
+                <div class="mini-noticia">
+                     <img src="https://kinsta.com/es/wp-content/uploads/sites/8/2021/10/optimize-css.jpeg" alt="CSS Web">
+                     <div class="mini-info">
+                         <span class="tag-mini">Web</span>
+                         <p class="titulo-relacionado">Cómo el CSS moderno mata a las imágenes pesadas.</p>
+                     </div>
+                </div>
+            </a>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 El Eco Digital | Sección Tecnología</p>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('mobile-menu');
+        const navMenu = document.getElementById('nav-menu');
+
+        menuBtn.addEventListener('click', (e) => {
+            navMenu.classList.toggle('active');
+            e.stopPropagation();
+        });
+
+        document.addEventListener('click', (e) => {
+            if (navMenu.classList.contains('active') && !navMenu.contains(e.target)) {
+                navMenu.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>

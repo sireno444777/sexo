@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deportes - El Eco Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <button class="menu-toggle" id="mobile-menu" aria-label="Abrir menú">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <h1>EL ECO DIGITAL</h1>
+        <p class="seccion-texto">Deportes > Alto Rendimiento</p>
+ 
+     <nav id="nav-menu">
+        <a href="index.html">Inicio</a>
+        <a href="tecnologia.html">Tecnología</a>
+        <a href="deportes.html">Deportes</a>
+        <a href="cultura.html">Cultura</a>
+        <a href="comida.html">Comida</a>
+        <a href="moda.html">Moda</a>
+        <a href="musica.html">Música</a>
+     </nav>
+    </header>
+    <div class="main-container">
+        <main class="noticia-principal">
+            <article class="noticia-cuerpo">
+                <span class="tag">Fútbol</span>
+                <p class="fecha-publicacion">Publicado: 29 MAY 2026</p>
+                
+                <h1>El fin de los fichajes millonarios: ¿Burbuja a punto de estallar?</h1>
+                
+                <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?q=80&w=1200&auto=format&fit=crop" alt="Estadio de fútbol" class="img-noticia">
+                
+                <p class="subtitulo">Las nuevas regulaciones financieras están obligando a los clubes europeos a priorizar la cantera sobre la chequera.</p>
+                
+                <div class="contenido-texto">
+                    <p>Analistas sugieren que el mercado verá una caída del 30% en los traspasos durante el próximo verano, marcando el inicio de una era más austera pero competitiva donde el talento joven será el activo más valioso.</p>
+                </div>
+            </article>
+
+            <article class="noticia-secundaria">
+                <span class="tag">Motor</span>
+                <h2>Fórmula E: El rugido eléctrico conquista las ciudades</h2>
+                <div class="contenido-texto">
+                    <p>La tecnología de baterías ha alcanzado un punto de inflexión que permite carreras más largas y agresivas, robando audiencia a las categorías tradicionales.</p>
+                </div>
+            </article>
+            
+            <section class="agenda-vandal">
+                <h3>Marcadores del Fin de Semana</h3>
+                <ul class="lista-marcadores">
+                    <li>Final de Grand Slam: 3 - 2 (Batalla de 5 horas)</li>
+                    <li>Derbi Local: 0 - 0 (Defensas de hierro)</li>
+                    <li>Maratón Mundial: Nuevo récord (1:58:12)</li>
+                </ul>
+            </section>
+        </main>
+
+        <aside class="relacionados">
+            <h3>Artículos relacionados</h3>
+    
+            <a href="lentes.html" class="mini-noticia-link">
+                <div class="mini-noticia">
+                    <img src="https://revistamercado.do/wp-content/uploads/2024/09/gafas-de-realidad-aumentada-meta-orion.jpg" alt="Lentes RA">
+                    <div class="mini-info">
+                       <span class="tag-mini">Gadgets</span>
+                       <p class="titulo-relacionado">Entrenando con RA: El futuro del gym.</p>
+                    </div>
+                </div>
+             </a>
+
+            <a href="clima.html" class="mini-noticia-link">
+                <div class="mini-noticia">
+                     <img src="https://wmo.int/sites/default/files/article_bulletin/featured_media/NWP_3.png" alt="Clima IA">
+                     <div class="mini-info">
+                         <span class="tag-mini">IA</span>
+                         <p class="titulo-relacionado">Cómo la IA predice lesiones deportivas.</p>
+                     </div>
+                </div>
+            </a>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 El Eco Digital | Sección Deportes</p>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('mobile-menu');
+        const navMenu = document.getElementById('nav-menu');
+
+        menuBtn.addEventListener('click', (e) => {
+            navMenu.classList.toggle('active');
+            e.stopPropagation();
+        });
+
+        document.addEventListener('click', (e) => {
+            if (navMenu.classList.contains('active') && !navMenu.contains(e.target)) {
+                navMenu.classList.remove('active');
+            }
+        });
+    </script>
+
+</body>
+</html>
+
